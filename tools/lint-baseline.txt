@@ -1,0 +1,4 @@
+sim/events/events.gd: Function "_run" has more than 6 return statements (max-returns) | dispatch over event kinds; split into a { kind: fn } table, review 2027-01
+sim/core/world_core.gd: Function "fx_add" has more than 5 arguments (function-arguments-number) | called from every sim module; pack args into a dictionary in its own change, review 2027-01
+view/map/life_layer.gd: Function "_citizen" has more than 5 arguments (function-arguments-number) | draw helper, pass a context dictionary, review 2027-01
+view/map/life_layer.gd: Function "_unit" has more than 5 arguments (function-arguments-number) | draw helper, pass a context dictionary, review 2027-01

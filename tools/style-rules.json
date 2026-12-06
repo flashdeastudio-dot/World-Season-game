@@ -1,0 +1,47 @@
+{
+  "chars": {
+    "—": "long dash: use a comma, colon or hyphen",
+    "–": "en dash: ranges use a hyphen",
+    "·": "middle dot separator: use a comma or a new line"
+  },
+  "phrases": [
+    "Коротко:",
+    "Давайте разберёмся",
+    "в современном мире",
+    "играет ключевую роль",
+    "не просто",
+    "погрузитесь",
+    "уникальный опыт",
+    "delve",
+    "seamless",
+    "leverage",
+    "robust",
+    "in today's world",
+    "game-changer"
+  ],
+  "include": [
+    "*.gd",
+    "*.gdshader",
+    "*.md",
+    "*.json",
+    "*.cfg",
+    "*.tscn",
+    "*.godot",
+    "*.py"
+  ],
+  "exclude_dirs": [
+    ".godot",
+    ".git",
+    "_to_delete",
+    "create-kit",
+    "node_modules",
+    "android",
+    "build",
+    "godot-cpp",
+    "bin"
+  ],
+  "exclude_files": [
+    "tools/style-rules.json",
+    "native/extension_api.json"
+  ]
+}
